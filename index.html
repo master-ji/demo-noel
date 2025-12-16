@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Merry Christmas 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Nền mờ -->
+<div id="overlay" class="overlay" onclick="closePopup()"></div>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+    <div class="popup-box">
+        <button class="close-btn" onclick="closePopup()">✖</button>
+
+        <div class="icon top-left">🎁</div>
+        <div class="icon top-right">🎅</div>
+        <div class="icon bottom-left">⭐</div>
+        <div class="icon bottom-right">❄️</div>
+
+        <div class="popup-text">
+            🎄 Merry Christmas 🎄<br><br>
+            Chúc bạn một mùa Giáng Sinh<br>
+            an lành – ấm áp – hạnh phúc ❤️
+        </div>
+    </div>
+</div>
+
+<!-- Nút mở lời chúc -->
+<button class="open-btn" onclick="openPopup()">💌 Lời chúc</button>
+
+<body>
+<audio id="bg-music" autoplay loop>
+    <source src="music/hoa-nhip-giang-sinh.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-btn">🔊</button>
+
+    <!-- ❄️ Tuyết -->
+    <div class="snow"></div>
+
+    <!-- 🌟 Ngôi sao -->
+    <div class="star">⭐</div>
+<!-- 🌲 Cây thông Noel -->
+<div class="tree-container">
+    <img src="images/tree.png" alt="Christmas Tree" class="tree-img">
+</div>
+        <!-- 🎁 Quà -->
+        <div class="gift left">🎁</div>
+        <div class="gift right">🎁</div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- 💡 Đèn -->
+<div class="light l1"></div>
+<div class="light l2"></div>
+<div class="light l3"></div>
+<div class="light l4"></div>
+<div class="light l5"></div>
+<div class="light l6"></div>
+
+<!-- 🔔 Chuông -->
+<div class="bell b1">🔔</div>
+<div class="bell b2">🔔</div>
+
+<!-- 🍭 Kẹo gậy -->
+<div class="candy c1">🍭</div>
+<div class="candy c2">🍭</div>
+<div class="corner-icon tl">🎁</div>
+<div class="corner-icon tr">❄️</div>
+<div class="corner-icon bl">⭐</div>
+<div class="corner-icon br">🔔</div>
+
+</body>
+</html>

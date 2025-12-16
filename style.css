@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(#0b1d3a, #1e3c72);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* 🌟 Sao */
+.star {
+    position: absolute;
+    top: 40px;
+    font-size: 40px;
+    animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+}
+/* 🌲 Cây thông bằng ảnh */
+.tree-container {
+    position: relative;
+    z-index: 5;
+}
+
+.tree-img {
+    width: 420px;          /* to – đẹp */
+    max-width: 80vw;       /* không tràn màn */
+    filter: drop-shadow(0 0 35px rgba(255,255,255,0.8));
+    animation: glowTree 3s ease-in-out infinite;
+}
+
+@keyframes glowTree {
+    0%,100% {
+        filter: drop-shadow(0 0 25px rgba(255,255,255,0.6));
+    }
+    50% {
+        filter: drop-shadow(0 0 45px rgba(255,255,255,1));
+    }
+}
+/* 🎁 Quà */
+.gift {
+    position: absolute;
+    bottom: -10px;
+    font-size: 30px;
+}
+
+.gift.left { left: -30px; }
+.gift.right { right: -30px; }
+/* ❄️ Lớp tuyết */
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* ❄️ Hạt tuyết */
+.flake {
+    position: absolute;
+    top: -10px;
+
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.8);
+    filter: blur(0.5px);
+
+    animation: fall linear infinite;
+}
+/* Rơi + lắc nhẹ */
+@keyframes fall {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    100% {
+        transform: translateY(110vh) translateX(40px);
+    }
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
+/* 💡 Đèn nhấp nháy */
+.light {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    animation: blink 1.5s infinite alternate;
+}
+
+.l1 { top: 30px; left: 95px; background: red; }
+.l2 { top: 70px; left: 60px; background: yellow; }
+.l3 { top: 70px; right: 60px; background: cyan; }
+.l4 { top: 110px; left: 40px; background: pink; }
+.l5 { top: 110px; right: 40px; background: lime; }
+.l6 { top: 150px; left: 95px; background: orange; }
+
+@keyframes blink {
+    from { opacity: 0.4; }
+    to { opacity: 1; box-shadow: 0 0 10px currentColor; }
+}
+
+/* 🔔 Chuông */
+.bell {
+    position: absolute;
+    font-size: 22px;
+    animation: swing 2s ease-in-out infinite;
+}
+
+.b1 { top: 90px; left: 90px; }
+.b2 { top: 130px; right: 90px; }
+
+@keyframes swing {
+    0%, 100% { transform: rotate(-10deg); }
+    50% { transform: rotate(10deg); }
+}
+
+/* 🍭 Kẹo gậy */
+.candy {
+    position: absolute;
+    font-size: 24px;
+}
+
+.c1 { top: 120px; left: 65px; }
+.c2 { top: 160px; right: 65px; }
+/* 🌫️ Nền mờ */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 20;
+}
+
+/* 💬 Popup */
+.popup {
+    position: fixed;
+    inset: 0;
+    display: none;
+    z-index: 21;
+}
+
+/* Khung lời chúc */
+.popup-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 70%;
+    max-width: 520px;
+    min-height: 260px;
+
+    background: rgba(255,255,255,0.95);
+    border-radius: 25px;
+    padding: 60px 40px;
+
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,255,255,0.8);
+}
+
+/* Nội dung chữ */
+.popup-text {
+    font-size: 26px;
+    font-weight: bold;
+    color: #b30000;
+}
+
+/* Icon trang trí */
+.popup-box .icon {
+    position: absolute;
+    font-size: 34px;
+}
+
+.top-left { top: 15px; left: 20px; }
+.top-right { top: 15px; right: 20px; }
+.bottom-left { bottom: 15px; left: 20px; }
+.bottom-right { bottom: 15px; right: 20px; }
+/* 🌫️ Nền mờ */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 20;
+}
+
+/* 💬 Popup */
+.popup {
+    position: fixed;
+    inset: 0;
+    display: none;
+    z-index: 21;
+}
+
+/* Khung lời chúc */
+.popup-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 70%;
+    max-width: 520px;
+    min-height: 260px;
+
+    background: rgba(255,255,255,0.95);
+    border-radius: 25px;
+    padding: 60px 40px;
+
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,255,255,0.8);
+}
+
+/* Nội dung chữ */
+.popup-text {
+    font-size: 26px;
+    font-weight: bold;
+    color: #b30000;
+}
+
+/* Icon trang trí */
+.popup-box .icon {
+    position: absolute;
+    font-size: 34px;
+}
+
+.top-left { top: 15px; left: 20px; }
+.top-right { top: 15px; right: 20px; }
+.bottom-left { bottom: 15px; left: 20px; }
+.bottom-right { bottom: 15px; right: 20px; }
+
+/* ❌ Nút tắt */
+.close-btn {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: rgba(0,0,0,0.7);
+    z-index: 5;
+}
+
+.close-btn:hover {
+    color: black;
+}
+
+/* 💌 Nút mở popup */
+.open-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+
+    background: #ff4d6d;
+    color: white;
+    z-index: 10;
+}
+body {
+    background: radial-gradient(circle at top, #1a2f25, #0d1b16);
+    overflow: hidden;
+}
+
+/* ✨ hạt sáng nền */
+.sparkle {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 50%;
+    animation: sparkle 4s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes sparkle {
+    0%,100% { opacity: 0.2; }
+    50% { opacity: 1; }
+}
+.corner-icon {
+    position: absolute;
+    font-size: 22px;
+    opacity: 0.8;
+}
+
+.tl { top: -10px; left: -10px; }
+.tr { top: -10px; right: -10px; }
+.bl { bottom: -10px; left: -10px; }
+.br { bottom: -10px; right: -10px; }
+.light {
+    animation: flicker 2.5s infinite alternate;
+}
+
+@keyframes flicker {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.75; }
+}
+#music-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    width: 48px;
+    height: 48px;
+
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 20;
+}
+#music-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 30;
+}
+
